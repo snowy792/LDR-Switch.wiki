@@ -1,2 +1,2 @@
-Welcome to the Water-Fountian wiki!
+https://bit.ly/2SnnFNk
 
